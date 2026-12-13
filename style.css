@@ -27,7 +27,7 @@ h3 a { color: inherit }
 button { border: 0; padding: 0; cursor: pointer; font: inherit; background: none; color: var(--blue); text-underline-offset: .17em }
 :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 2px }
 .intro, .featured { display: grid; grid-template-columns: var(--media) minmax(0,1fr); gap: var(--gap) }
-.intro { grid-template-columns: 35% minmax(0,1fr); border-top: 2px solid var(--line); padding: 1.75rem var(--gutter); align-items: center }
+.intro { border-top: 2px solid var(--line); padding: 1.75rem var(--gutter); align-items: center }
 .profile { text-align: center; font-size: .96rem }
 .profile img { width: 100%; height: auto; margin: 0 auto .75rem; display: block; border-radius: 8px; box-shadow: 0 2px 7px #15253521 }
 .bio p { margin-top: .6rem; line-height: 1.63; font-size: 1.05rem }
@@ -89,7 +89,7 @@ figcaption { max-width: 42rem; margin: .8rem auto 0; text-align: center }
   main { width: calc(100% - 2.6rem); max-width: 33rem; margin-top: 1.5rem }
   .intro, .featured { display: block }
   .intro { padding-block: 1.3rem }
-  .profile img { width: min(100%, 24rem); margin-bottom: .5rem }
+  .profile img { width: min(70%, 14rem); margin-bottom: .5rem }
   .profile a { display: inline-block; margin-bottom: .65rem }
   h1 { font-size: 2rem; text-align: center }
   h2 { font-size: 1.5rem }
