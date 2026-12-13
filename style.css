@@ -1,0 +1,148 @@
+:root {
+  --ink: #242b34;
+  --subtle: #545d67;
+  --blue: #115c94;
+  --line: #d8dfe5;
+  --gutter: 1.55rem;
+  --media: 15.5rem;
+  --gap: 2.4rem;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font: 1rem/1.55 Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+main { max-width: 57.75rem; width: calc(100% - 4rem); margin: 3.4rem auto 2rem }
+h1, h2, h3, p, figure { margin: 0 }
+h1, h2 { line-height: 1.2; letter-spacing: -.025em; color: #1b2531 }
+h1 { font-size: 2.25rem }
+h2 { font-size: 1.75rem }
+h3 { color: #245f99; font-size: 1.15rem; line-height: 1.33; margin-bottom: .2rem }
+a { color: var(--blue); text-decoration: none; text-underline-offset: .17em }
+a:hover, button:hover { text-decoration: underline }
+h3 a { color: inherit }
+button { border: 0; padding: 0; cursor: pointer; font: inherit; background: none; color: var(--blue); text-underline-offset: .17em }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 2px }
+.intro, .featured { display: grid; grid-template-columns: var(--media) minmax(0,1fr); gap: var(--gap) }
+.intro { border-top: 2px solid var(--line); padding: 1.75rem var(--gutter); align-items: center }
+.profile { text-align: center; font-size: .96rem }
+.profile img { width: 92%; height: auto; margin: 0 auto .75rem; display: block; border-radius: 8px; box-shadow: 0 2px 7px #15253521 }
+.bio p { margin-top: .6rem; line-height: 1.63; font-size: 1.05rem }
+.contacts { display: flex; gap: 1.8rem; margin-top: .8rem; flex-wrap: wrap }
+.contacts a { color: var(--ink); display: inline-flex; align-items: center; gap: .4rem; min-height: 2rem; font-size: 1rem }
+.contacts a:hover { color: var(--blue) }
+.contacts svg { width: 1.4rem; height: 1.4rem }
+section, footer { padding: 1.45rem var(--gutter) 2rem; border-top: 1.5px solid var(--line) }
+.section-head, footer { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; flex-wrap: wrap }
+.filter { display: flex; align-items: center; gap: .62rem; color: #959da7 }
+.filter button { min-height: 2.2rem }
+.filter [aria-pressed="true"] { color: var(--ink); font-weight: bold; text-decoration: none; cursor: default }
+.featured { margin-top: 1.4rem; align-items: start }
+.featured + .featured { margin-top: 2.2rem }
+.figure { cursor: zoom-in; display: block; margin-top: .2rem }
+.scene { display: flex; position: relative; align-items: center; justify-content: center; gap: 3% }
+.scene img { display: block; width: 100%; min-width: 0; height: auto; max-height: 13rem; object-fit: contain; border-radius: 5px }
+.tracking img:first-child { width: 45% }
+.tracking img:last-child { width: 52% }
+.walking { width: min(100%, 14rem); margin-inline: auto }
+.walking > img:last-child { position: absolute; top: 4%; left: 3%; width: 32%; background: #fff; padding: 2% }
+.walls img { width: 48.5% }
+.projects .featured { align-items: center }
+.projects .links { margin-top: .55rem }
+.entry { line-height: 1.44 }
+.venue { color: var(--subtle); font-style: italic; margin-top: .1rem }
+.links { margin: .17rem 0 }
+.links span { padding: 0 .25rem; color: #767e86 }
+.summary { margin-top: .6rem }
+.additional, .projects article { margin-top: 1.4rem }
+.additional { border-top: 1px solid #e3e8ec; padding-top: 1.4rem }
+.projects h3 { color: var(--ink) }
+footer { font-size: .875rem; color: var(--subtle); padding-bottom: 0 }
+dialog { width: 56rem; max-width: 94vw; max-height: 94dvh; border: none; border-radius: 10px; padding: 0 1.4rem 1.3rem; color: var(--ink) }
+dialog::backdrop { background: #101a29b8 }
+body:has(dialog[open]) { overflow: hidden }
+.viewer-head, .views { display: flex; align-items: center; gap: .8rem }
+.viewer-head { justify-content: space-between; margin: .35rem -.6rem .65rem 0 }
+.views { flex-wrap: wrap; column-gap: 1.4rem; row-gap: .2rem }
+.views button { padding: .45rem 0 }
+.views [aria-pressed="true"] { color: var(--ink); box-shadow: 0 2px var(--blue) }
+.stage .scene { max-width: 100%; margin: 0 auto }
+.stage .scene img { max-height: 65dvh }
+.stage .walking { width: min(100%, 76dvh) }
+.stage .walking > img:first-child { aspect-ratio: auto }
+.stage .walking > img:last-child { left: 2%; top: 2% }
+dialog form { margin: 0 }
+dialog form button { font: 1.9rem/1 sans-serif; width: 2.8rem; height: 2.8rem; color: var(--ink) }
+dialog form button:hover { text-decoration: none; color: var(--blue) }
+
+figcaption { max-width: 42rem; margin: .8rem auto 0; text-align: center }
+@media (max-width: 55rem) {
+  :root { --gutter: .5rem; --media: 29%; --gap: 1.6rem }
+  main { width: calc(100% - 3rem); margin-top: 2rem }
+  .contacts { gap: 1rem }
+  .profile img { width: 100% }
+}
+@media (max-width: 43rem) {
+  :root { --gutter: 0 }
+  main { width: calc(100% - 2.6rem); max-width: 33rem; margin-top: 1.5rem }
+  .intro, .featured { display: block }
+  .intro { padding-block: 1.3rem }
+  .profile img { width: min(60%, 13rem); margin-bottom: .5rem }
+  .profile a { display: inline-block; margin-bottom: .65rem }
+  h1 { font-size: 2rem; text-align: center }
+  h2 { font-size: 1.5rem }
+  .bio p { font-size: 1rem; line-height: 1.55 }
+  .contacts { gap: .5rem; justify-content: space-between }
+  .contacts a { gap: .3rem; font-size: .94rem; min-height: 2.75rem }
+  .contacts svg { width: 1.17rem; height: 1.17rem }
+  .figure { margin: 0 auto 1rem; max-width: 20rem }
+  .figure img { max-height: 16.5rem }
+  .walking { width: min(100%, 17.75rem) }
+  dialog { padding-inline: .8rem }
+  .views { column-gap: .85rem; font-size: .94rem }
+  .viewer-head { gap: .15rem }
+  .viewer-head form button { width: 2rem }
+  .stage .walls, .stage .tracking { flex-wrap: wrap; row-gap: .65rem }
+  .stage .walls img, .stage .tracking img { width: 100%; max-height: 29dvh }
+  .filter { gap: .4rem; font-size: .96rem }
+  section { padding-block: 1.2rem 1.6rem }
+  .featured + .featured { border-top: 1px solid #e3e8ec; padding-top: 1.65rem; margin-top: 1.65rem }
+  footer { justify-content: center; text-align: center }
+}
+@media (max-width: 23rem) {
+  .contacts { display: grid; grid-template-columns: repeat(2,1fr); gap: 0 1.25rem; width: fit-content; margin-inline: auto }
+}
+
+.cover { position: relative; margin-top: .2rem; width: 100% }
+.cover .figure { margin: 0 }
+.cover video, .stage video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.stage video { max-height: 65dvh; background: #101318 }
+.playback {
+  position: absolute;
+  left: .4rem;
+  bottom: .4rem;
+  padding: .45rem;
+  border-radius: 50%;
+  background: #101821c7;
+  color: white;
+}
+.playback svg { display: block; width: 1rem; height: 1rem }
+.playback:hover, .playback:focus-visible { background: #101821 }
+.playback.playing .play-icon, .playback:not(.playing) .pause-icon { display: none }
+@media (max-width: 43rem) {
+  .cover { margin: 0 auto 1rem; max-width: 20rem }
+  .playback { padding: .65rem }
+}
+
+/* Leave the maze start and goal visible. */
+.gait-cover .playback { left: 0; bottom: 0; padding: .3rem }
+#characterizing-gait { scroll-margin-top: 1.5rem }
+dialog:has(.stage .scene:not([hidden]) video[src*="characterizing-three.mp4"]) { width: min(91rem, calc(97.5dvh + 2.8rem)) }

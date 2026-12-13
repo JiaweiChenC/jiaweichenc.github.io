@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jiawei Chen | Columbia University</title>
+  <meta name="description" content="Jiawei Chen is a Ph.D. candidate at Columbia University studying human movement, rehabilitation robotics, virtual reality, and computer vision.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <div class="profile">
+      <img src="jiawei-chen.webp" width="768" height="768" alt="Jiawei Chen">
+      <a href="mailto:jc5667@columbia.edu">jc5667@columbia.edu</a>
+    </div>
+    <div class="bio">
+      <h1>Jiawei Chen</h1>
+      <p>I’m a Ph.D. candidate in Mechanical Engineering at <a href="https://www.columbia.edu/">Columbia University</a>. I work with <a href="https://roar.me.columbia.edu/people/sunil-k-agrawal">Sunil K. Agrawal</a> in the <a href="https://roar.me.columbia.edu/">Robotics and Rehabilitation (RoAR) Lab</a>.</p>
+      <p>I use virtual reality mazes to study how finding a route affects the way people walk and keep their balance. I also develop robot-assisted exercises for rehabilitation and use computer vision to track human movement.</p>
+      <p>I earned my M.S. at Columbia, with a focus on robotics and control, and my B.S. at Northeastern University in Shenyang, China.</p>
+      <nav class="contacts" aria-label="Contact and profiles">
+        <a href="mailto:jc5667@columbia.edu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><rect x="1.8" y="4.4" width="20.4" height="15.2" rx="2.5"/><path d="M2.5 6l8.4 6.15a1.85 1.85 0 0 0 2.2 0L21.5 6"/></svg>Email
+        </a>
+        <a href="https://github.com/JiaweiChenC">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.15c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.07-.7.07-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.42.36.78 1.06.78 2.14v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/jiawei-chen-762959209/">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.5 8.3v10.4h3.2V9.3zm-.28-3.25a1.88 1.88 0 1 0 3.76 0 1.88 1.88 0 0 0-3.76 0Zm5.65 3.25v10.4h3.23v-5.15c0-1.35.27-2.65 1.95-2.65 1.67 0 1.7 1.53 1.7 2.73v5.07H20V14c0-2.8-.61-4.96-3.88-4.96a3.41 3.41 0 0 0-3.06 1.68h-.04V9.3z"/></svg>LinkedIn
+        </a>
+        <a href="Jiawei-Chen-CV.pdf" target="_blank" rel="noopener" aria-label="View CV (PDF)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8.5 12h7M8.5 16h7"/></svg>CV
+        </a>
+      </nav>
+    </div>
+  </header>
+  <section aria-labelledby="publications">
+    <div class="section-head">
+      <h2 id="publications">Publications</h2>
+      <div class="filter" role="group" aria-label="Publication list" hidden>
+        <button aria-pressed="true" data-scope="selected">Selected</button><span aria-hidden="true">/</span>
+        <button aria-pressed="false" data-scope="all">All (10)</button>
+      </div>
+    </div>
+    <div id="papers">
+      <article class="featured">
+        <div class="cover">
+          <a class="figure watch" href="videos/mask-hmr.mp4" aria-label="Enlarge video for MASK-HMR">
+            <span class="scene" data-label="Video" data-caption="Two skaters appear alongside the individual masks, body-part masks, and 3D meshes that MASK-HMR predicts for each frame.">
+              <video src="videos/mask-hmr.mp4" poster="videos/mask-hmr.jpg" width="960" height="540" aria-label="Two skaters appear alongside the individual masks, body-part masks, and 3D meshes that MASK-HMR predicts for each frame." muted loop playsinline preload="metadata"></video>
+            </span>
+          </a>
+          <button class="playback" type="button" aria-label="Play video for MASK-HMR" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path class="play-icon" d="M6 3l14 9-14 9z"/>
+              <path class="pause-icon" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+            </svg>
+          </button>
+        </div>
+        <div hidden>
+          <span class="scene single" data-label="3D meshes" data-caption="MASK-HMR reconstructs both players’ poses as they reach for the ball.">
+            <img src="figures/mesh.webp" alt="MASK-HMR reconstructs both players’ poses as they reach for the ball.">
+          </span>
+          <span class="scene single" data-label="Body parts" data-caption="The colored masks distinguish body parts, including where the players’ legs overlap." hidden>
+            <img src="figures/masks.webp" alt="The colored masks distinguish body parts, including where the players’ legs overlap.">
+          </span>
+          <span class="scene single" data-label="Original" data-caption="The original photograph used for the body masks and 3D reconstruction." hidden>
+            <img src="figures/soccer.webp" alt="The original photograph used for the body masks and 3D reconstruction.">
+          </span>
+        </div>
+        <div class="entry">
+          <h3>MASK-HMR: Real-Time Multi-Person Human Mesh Recovery with Implicit Mask Prompts</h3>
+          <p><strong>Jiawei Chen</strong> and S. K. Agrawal</p>
+          <p class="venue">Manuscript in preparation, 2026</p>
+          <p class="links"><a class="watch" href="videos/mask-hmr.mp4">Video</a> <span aria-hidden="true">·</span> <a class="view" href="figures/mesh.webp">View figures</a></p>
+          <p class="summary">MASK-HMR estimates 3D body shapes and poses for multiple people in a single pass. I’m adapting it to detect freezing of gait in people with Parkinson’s disease without wearable markers.</p>
+        </div>
+      </article>
+      <article class="featured">
+        <div class="cover">
+          <a class="figure watch" href="videos/pd-maze.mp4" aria-label="Enlarge video for the Parkinson’s disease study">
+            <span class="scene" data-label="Video" data-caption="A participant navigates the same virtual maze without a marked route (top) and with the route shown (bottom). The maps track each step.">
+              <video src="videos/pd-maze.mp4" poster="videos/pd-maze.jpg" width="720" height="720" aria-label="A participant navigates the same virtual maze without a marked route (top) and with the route shown (bottom). The maps track each step." muted loop playsinline preload="metadata"></video>
+            </span>
+          </a>
+          <button class="playback" type="button" aria-label="Play video for the Parkinson’s disease study" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path class="play-icon" d="M6 3l14 9-14 9z"/>
+              <path class="pause-icon" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+            </svg>
+          </button>
+        </div>
+        <div hidden>
+          <span class="scene tracking" data-label="VR setup" data-caption="Trackers on the waist and feet record movement as the participant navigates a virtual maze.">
+            <img src="figures/trackers.webp" alt="Participant wearing a VR headset and motion trackers">
+            <img src="figures/vr-floor.webp" alt="A virtual floor maze from the Parkinson’s disease study">
+          </span>
+          <span class="scene single" data-label="Maze conditions" data-caption="Participants either planned their own route or followed a visible path to the goal." hidden>
+            <img src="figures/parkinsons.webp" alt="Participants either planned their own route or followed a visible path to the goal.">
+          </span>
+        </div>
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1109/TNSRE.2025.3648325">Navigation in Virtual Reality Floor Mazes: Added Cognitive Demand and Its Effects on Gait and Balance in Parkinson’s Disease</a></h3>
+          <p><strong>Jiawei Chen</strong>, V. P. Basavatia, K. T. Kwei, and S. K. Agrawal</p>
+          <p class="venue">IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 34, pp. 382–393, 2026</p>
+          <p class="links"><a href="https://doi.org/10.1109/TNSRE.2025.3648325">Paper</a> <span aria-hidden="true">·</span> <a class="watch" href="videos/pd-maze.mp4">Video</a> <span aria-hidden="true">·</span> <a class="view" href="figures/trackers.webp">View figures</a></p>
+          <p class="summary">When people with Parkinson’s disease navigated a virtual maze, those who experienced freezing of gait took shorter, slower strides. The difference grew as the mazes became more difficult.</p>
+        </div>
+      </article>
+      <article class="featured" id="characterizing-gait">
+        <div class="cover gait-cover">
+          <a class="figure watch" href="videos/characterizing-three.mp4?v=4" aria-label="Enlarge video for the gait and balance study">
+            <span class="scene" data-label="Video" data-caption="The maze below the recording tracks each foot. The plots show stride length (SL), stride width (SW), stride time (ST), stride velocity (SV), and stance phase percentage (STP). Right-foot positions near 9.9 s are estimated from the surrounding tracker data.">
+              <video src="videos/characterizing-three.mp4?v=4" poster="videos/characterizing-three.jpg?v=4" width="1680" height="1120" aria-label="Lab recording above the animated maze on the left, with five synchronized gait plots on the right." muted loop playsinline preload="metadata"></video>
+            </span>
+          </a>
+          <button class="playback" type="button" aria-label="Play video for the gait and balance study" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path class="play-icon" d="M6 3l14 9-14 9z"/>
+              <path class="pause-icon" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+            </svg>
+          </button>
+        </div>
+        <div hidden>
+            <span class="scene" data-label="Stride plots" data-caption="Each heel strike adds a marker to the maze. The plots show stride length (SL), width (SW), time (ST), velocity (SV), and stance phase percentage (STP). Right-foot positions near 9.9 s are estimated from the surrounding tracker data.">
+              <video src="videos/characterizing-gait.mp4?v=4" poster="videos/characterizing-gait.jpg?v=4" width="1746" height="920" aria-label="Each heel strike adds a marker to the maze. The plots show stride length (SL), width (SW), time (ST), velocity (SV), and stance phase percentage (STP)." muted loop playsinline preload="none"></video>
+            </span>
+          <span class="scene" data-label="Lab video" data-caption="The walker wears a VR headset and foot trackers. Each marker corresponds to a heel strike. Right-foot positions near 9.9 s are estimated from the surrounding tracker data." hidden>
+            <video src="videos/characterizing-lab.mp4?v=4" poster="videos/characterizing-lab.jpg?v=4" width="1746" height="920" aria-label="Walking in the lab alongside five synchronized gait plots." muted loop playsinline preload="none"></video>
+          </span>
+          <span class="scene walking" data-label="Walking task" data-caption="A participant walks across the lab while wearing a headset and trackers. The inset shows the virtual maze.">
+            <img src="figures/walking.webp" alt="Participant in the lab wearing a VR headset and trackers">
+            <img src="figures/maze.webp" alt="The virtual maze">
+          </span>
+          <span class="scene single" data-label="Step types" data-caption="Foot placement during a straight step, a left turn, and a left spin." hidden>
+            <img src="figures/steps.png" alt="Foot placement during a straight step, a left turn, and a left spin.">
+          </span>
+        </div>
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1109/TNSRE.2025.3567857">Characterizing Gait and Balance While Navigating Through a Virtual Reality Floor Maze</a></h3>
+          <p><strong>Jiawei Chen</strong>, P. De Sanctis, J. Verghese, and S. K. Agrawal</p>
+          <p class="venue">IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 33, pp. 1876–1885, 2025</p>
+          <p class="links"><a href="https://doi.org/10.1109/TNSRE.2025.3567857">Paper</a> <span aria-hidden="true">·</span> <a class="watch" href="videos/characterizing-three.mp4?v=4">Video</a> <span aria-hidden="true">·</span> <a class="watch" href="videos/characterizing-gait.mp4?v=4">Stride plots</a> <span aria-hidden="true">·</span> <a class="view" href="figures/walking.webp">View figures</a></p>
+          <p class="summary">We distinguished straight steps, turns, and spins to see how people adjusted their balance as they navigated increasingly difficult mazes.</p>
+        </div>
+      </article>
+      <article class="featured">
+        <a class="figure" href="figures/low.webp" aria-label="View figures for the cognitive function study">
+          <span class="scene walls" data-label="Wall heights" data-caption="The same floor maze with 2 cm walls and 2 m walls. The taller walls limit how much of the route is visible.">
+            <img src="figures/low.webp" alt="Maze with 2 cm walls">
+            <img src="figures/high.webp" alt="Maze with 2 m walls">
+          </span>
+          <span class="scene single" data-label="Foot placements" data-caption="Left and right foot placements along a route through the maze." hidden>
+            <img src="figures/trajectory.png" alt="Left and right foot placements along a route through the maze.">
+          </span>
+        </a>
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1109/TNSRE.2025.3605536">Association Between Cognitive Function and Spatial-Temporal Measures of Gait and Balance When Navigating a Virtual Reality Floor Maze</a></h3>
+          <p><strong>Jiawei Chen</strong>, D. Martelli, and S. K. Agrawal</p>
+          <p class="venue">IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 33, pp. 3534–3543, 2025</p>
+          <p class="links"><a href="https://doi.org/10.1109/TNSRE.2025.3605536">Paper</a> <span aria-hidden="true">·</span> <a class="view" href="figures/low.webp">View figures</a></p>
+          <p class="summary">In 65 older adults with probable dementia, walking patterns in virtual mazes were associated with attention and executive function. In mazes with tall walls, gait also correlated with auditory memory.</p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3>A Sham-Controlled Pilot Trial of Spinal Cord Stimulation for Freezing of Gait in Parkinson’s Disease (The Placebo-Burst-Tonic Trial)</h3>
+          <p>K. T. Kwei, J. Soto, N. Desai, V. P. Basavatia, M. A. Carpenter, K. Matulis, C. P. Swamy, Y. Taneff, L. Branco, N. F. Ince, A. Tarakad, <strong>Jiawei Chen</strong>, S. K. Agrawal, B. Najafi, S. A. Sheth, C. Winfree, A. Viswanathan, and N. Vanegas-Arroyave</p>
+          <p class="venue">Neuromodulation: Technology at the Neural Interface, under review, 2026</p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3><a href="https://doi.org/10.2196/85258">Combining Virtual Reality and EEG to Develop a Full-Immersive Spatial Navigation Training Program Informed by Region-Specific Brain Activation: Feasibility of a Single-Arm Clinical Trial for Individuals with Mild Cognitive Impairment</a></h3>
+          <p>S. K. Agrawal, <strong>Jiawei Chen</strong>, D. Barbusse, E. Weiss, and J. Verghese</p>
+          <p class="venue">JMIR Res. Protoc., preprint, 2026</p>
+          <p class="links"><a href="https://doi.org/10.2196/85258">Paper</a></p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1002/pmrj.13423">Bringing Rehabilitation Medicine to Light: Preliminary Outcomes of a Novel Multi-Institutional Workshop for High School Students</a></h3>
+          <p>S. Park, A. Adeniyi, E. Van Praagh, S. Patel, P. Lewis, M. Mazzeo-Weaver, O. Jumreornvong, R. Farah, <strong>Jiawei Chen</strong>, B. I. Lubin, M. A. P. Gavancho, D. Peña, V. Kapllani, B. A. Edgar, N. Prince, G. Fabela, Y. N. Blanco, J. N. De Souza, L. Fishman, S. K. Agrawal, and D. Putrino</p>
+          <p class="venue">PM&amp;R, vol. 18, no. 1, pp. 60–66, 2026</p>
+          <p class="links"><a href="https://doi.org/10.1002/pmrj.13423">Paper</a></p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1093/geroni/igaf122.2273">Spatial Navigation Intervention Informed by Region-Specific Brain Activation for Individuals at Risk for Dementia</a></h3>
+          <p>P. De Sanctis, S. K. Agrawal, <strong>Jiawei Chen</strong>, and J. Verghese</p>
+          <p class="venue">Innov. Aging, vol. 9, suppl. 2, 2025</p>
+          <p class="links"><a href="https://doi.org/10.1093/geroni/igaf122.2273">Paper</a></p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1109/TNSRE.2022.3221308">A Deep-Learning Based Real-Time Prediction of Seated Postural Limits and Its Application in Trunk Rehabilitation</a></h3>
+          <p>X. Ai, V. Santamaria, <strong>Jiawei Chen</strong>, B. Hu, C. Zhu, and S. K. Agrawal</p>
+          <p class="venue">IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 31, pp. 260–270, 2023</p>
+          <p class="links"><a href="https://doi.org/10.1109/TNSRE.2022.3221308">Paper</a></p>
+        </div>
+      </article>
+      <article class="additional">
+        <div class="entry">
+          <h3><a href="https://doi.org/10.3390/bioengineering10020126">SARN: Shifted Attention Regression Network for 3D Hand Pose Estimation in Medical Application</a></h3>
+          <p>C. Zhu, B. Hu, <strong>Jiawei Chen</strong>, X. Ai, and S. K. Agrawal</p>
+          <p class="venue">Bioengineering, vol. 10, no. 2, p. 126, 2023</p>
+          <p class="links"><a href="https://doi.org/10.3390/bioengineering10020126">Paper</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="projects" aria-labelledby="projects">
+    <h2 id="projects">Research projects</h2>
+    <article class="featured">
+        <a class="figure" href="figures/robust.webp" aria-label="View figures for RobUST">
+          <span class="scene single" data-label="Step and stride" data-caption="The starting and ending positions for the step and stride tasks in the RobUST frame.">
+            <img src="figures/robust.webp" alt="The starting and ending positions for the step and stride tasks in the RobUST frame.">
+          </span>
+          <span class="scene single" data-label="Lab setup" data-caption="Motion capture markers and force plates record movement during a step inside the frame." hidden>
+            <img src="figures/robust-lab.webp" alt="Motion capture markers and force plates record movement during a step inside the frame.">
+          </span>
+        </a>
+        <div class="entry">
+          <h3>Robotic Upright Stand Trainer (RobUST)</h3>
+          <p>I use motion capture and force plates to measure how the pelvis moves as someone takes a first step. I’m using those measurements to design a mobile robot that guides people with spinal cord injuries as they practice starting to walk.</p>
+          <p class="links"><a class="view" href="figures/robust.webp">View figures</a></p>
+        </div>
+    </article>
+    <article class="featured">
+        <a class="figure" href="figures/trust.webp" aria-label="View figures for TruST">
+          <span class="scene single" data-label="Trainer" data-caption="The seated TruST setup. Cables connect the torso belt to motors on the frame.">
+            <img src="figures/trust.webp" alt="The seated TruST setup. Cables connect the torso belt to motors on the frame.">
+          </span>
+          <span class="scene single" data-label="Top view" data-caption="An overhead view of the cable layout and motion capture cameras surrounding the seat." hidden>
+            <img src="figures/trust-top.webp" alt="An overhead view of the cable layout and motion capture cameras surrounding the seat.">
+          </span>
+        </a>
+        <div class="entry">
+          <h3>Robotic Trunk Support Trainer (TruST)</h3>
+          <p>I developed a model that predicts how far someone can lean while seated. The robot uses this prediction to adjust when it provides support. I also worked with 11 children who each completed 12 training sessions.</p>
+          <p class="links"><a href="https://doi.org/10.1109/TNSRE.2022.3221308">Paper</a> <span aria-hidden="true">·</span> <a class="view" href="figures/trust.webp">View figures</a></p>
+        </div>
+    </article>
+  </section>
+  <footer>
+    <span>© 2026 Jiawei Chen</span>
+  </footer>
+</main>
+<dialog aria-labelledby="caption">
+  <div class="viewer-head">
+    <div role="group" aria-label="Choose a view" class="views"></div>
+    <form method="dialog"><button aria-label="Close figure" autofocus>×</button></form>
+  </div>
+  <figure>
+    <div class="stage"></div>
+    <figcaption id="caption" aria-live="polite"></figcaption>
+  </figure>
+</dialog>
+</body>
+</html>
